@@ -33,3 +33,12 @@ OVS 와 HOST (h1, h2) 는 Mininet 을 사용해서 설정
     +-------|----------------+       +-----------------|------+  
             |                                          |  
             h1                                         h2  
+
+
+
+## PRISM Interface testcase  
+
+1. PRISM 1 에 접속
+2. pr-s1-eth0 에 ip 1.0.0.1/24 설정
+3. h1 에서 ping 1.0.0.1 실행
+4. ping 가면 성공
